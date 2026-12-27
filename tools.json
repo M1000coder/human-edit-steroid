@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Average sentence length",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 1800.0
+   },
+   {
+    "label": "Sentences",
+    "default": 95.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Long sentence share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Long sentences",
+    "default": 18.0
+   },
+   {
+    "label": "Sentences",
+    "default": 95.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Reading ease proxy",
+  "unit": "/100",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 1800.0
+   },
+   {
+    "label": "Syllables",
+    "default": 2600.0
+   }
+  ],
+  "expr": "120-(b/a)*40"
+ },
+ {
+  "name": "Passive share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Passive sentences",
+    "default": 14.0
+   },
+   {
+    "label": "Sentences",
+    "default": 95.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Filler words cut",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Filler found",
+    "default": 86.0
+   },
+   {
+    "label": "Keep percent",
+    "default": 15.0
+   }
+  ],
+  "expr": "a*(1-b/100)"
+ },
+ {
+  "name": "Paragraph length",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 1800.0
+   },
+   {
+    "label": "Paragraphs",
+    "default": 24.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Hook strength",
+  "unit": "/100",
+  "fields": [
+   {
+    "label": "Specific details",
+    "default": 7.0
+   },
+   {
+    "label": "Details total",
+    "default": 10.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Repetition share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Repeated phrases",
+    "default": 22.0
+   },
+   {
+    "label": "Phrases total",
+    "default": 310.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Edit time",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 2400.0
+   },
+   {
+    "label": "Words per minute",
+    "default": 90.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Voice match score",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Traits matched",
+    "default": 16.0
+   },
+   {
+    "label": "Traits total",
+    "default": 20.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Cut target",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 2600.0
+   },
+   {
+    "label": "Cut percent",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Final length",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 2600.0
+   },
+   {
+    "label": "Cut percent",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*(1-b/100)"
+ }
+]
